@@ -44,4 +44,4 @@ Laptop/desktop optimized layout
 
 Admin: admin@me.com, e@e.com
 
-Password: 123 the vercel link me on the top so that user cannot visit
+Password: 123 
