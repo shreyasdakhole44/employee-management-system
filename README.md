@@ -1,24 +1,20 @@
-Employee Management System (EMS)
-Role-Based Task Management Platform
+Employee Management System (EMS) – Role-Based Task Management Platform
 
 Employee Management System (EMS) is a role-based task management web application built using React.js.
-It offers a clean, modern dashboard experience for Admins and Employees, enabling efficient task assignment, tracking, and status management.
+It provides a clean, modern dashboard experience for both Admins and Employees, enabling efficient task assignment, tracking, and status management.
+ 
+ 🔗 Live Demo:
+https://employee-management-system-kappa-nine.vercel.app
 
-✨ Key Features
+(Best viewed on laptop/desktop)
+✨ Admin Authentication – Secure admin login to manage tasks and employees.
+✨ Task Creation & Assignment – Admin can create tasks with title, date, category, and description.
+✨ Employee Dashboard – Employees can view, accept, complete, or fail tasks.
+✨ Task Status Tracking – Real-time counts for New, Active, Completed, and Failed tasks.
+✨ Persistent Storage – Task data stored using browser Local Storage.
+✨ Modern Dark UI – Clean, professional interface optimized for laptop screens.
 
-🔐 Admin Authentication – Secure admin login to manage employees and tasks
-
-📝 Task Creation & Assignment – Create tasks with title, date, category, and description
-
-👨‍💼 Employee Dashboard – Employees can view, accept, complete, or fail tasks
-
-📊 Task Status Tracking – Real-time counts for New, Active, Completed, and Failed tasks
-
-💾 Persistent Storage – Task data stored using Browser Local Storage
-
-🌙 Modern Dark UI – Clean, professional interface optimized for laptop screens
-
-🛠️ Tech Stack
+Tech Stack
 
 Frontend: React.js
 
@@ -32,7 +28,7 @@ Storage: Local Storage
 
 Deployment: Vercel
 
-🚀 Live Highlights
+🚀 Live Features
 
 Role-based UI rendering (Admin & Employee)
 
@@ -40,9 +36,12 @@ Dynamic task dashboards
 
 Real-time task status updates
 
-Laptop/Desktop optimized layout
+Laptop/desktop optimized layout
+
+
 
 🔐 Demo Credentials
 
-Admin Email: admin@me.com / e@e.com
-Password: 123
+Admin: admin@me.com, e@e.com
+
+Password: 123 the vercel link me on the top so that user cannot visit
