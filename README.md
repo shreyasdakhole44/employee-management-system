@@ -1,16 +1,48 @@
-# React + Vite
+Employee Management System (EMS)
+Role-Based Task Management Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Employee Management System (EMS) is a role-based task management web application built using React.js.
+It offers a clean, modern dashboard experience for Admins and Employees, enabling efficient task assignment, tracking, and status management.
 
-Currently, two official plugins are available:
+✨ Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔐 Admin Authentication – Secure admin login to manage employees and tasks
 
-## React Compiler
+📝 Task Creation & Assignment – Create tasks with title, date, category, and description
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+👨‍💼 Employee Dashboard – Employees can view, accept, complete, or fail tasks
 
-## Expanding the ESLint configuration
+📊 Task Status Tracking – Real-time counts for New, Active, Completed, and Failed tasks
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+💾 Persistent Storage – Task data stored using Browser Local Storage
+
+🌙 Modern Dark UI – Clean, professional interface optimized for laptop screens
+
+🛠️ Tech Stack
+
+Frontend: React.js
+
+State Management: Context API
+
+Language: JavaScript (ES6+)
+
+Styling: CSS
+
+Storage: Local Storage
+
+Deployment: Vercel
+
+🚀 Live Highlights
+
+Role-based UI rendering (Admin & Employee)
+
+Dynamic task dashboards
+
+Real-time task status updates
+
+Laptop/Desktop optimized layout
+
+🔐 Demo Credentials
+
+Admin Email: admin@me.com / e@e.com
+Password: 123
